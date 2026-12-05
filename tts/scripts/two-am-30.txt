@@ -1,0 +1,107 @@
+<soft><slow>You're awake.</slow></soft>
+[pause]
+That's okay.
+[pause]
+You don't need to check the time again.
+[pause]
+The night is still here for you.
+[pause]
+Nothing needs solving at this hour.
+[pause]
+Let the day stay outside this room.
+[pause]
+The unfinished things can remain unfinished until light returns.
+[pause]
+One slow breath in…
+[pause]
+and a longer breath out.
+[pause]
+Again… in…
+[pause]
+and out…
+[pause]
+You're allowed to begin again from right here.
+[pause]
+Not forcing sleep.
+[pause]
+Just making space for it.
+[pause]
+If the mind wants a story about tomorrow… thank it…
+[pause]
+and set the story on a shelf until morning.
+[pause]
+if you want to replay today… thank it…
+[pause]
+and close the book for now.
+[pause]
+Worries can wait in another room.
+[pause]
+They don't need you right now.
+[pause]
+Soft belly.
+[pause]
+Soft hands.
+[pause]
+Unclench the jaw if it's tight.
+[pause]
+Drop the shoulders if they're raised.
+[pause]
+The dark is not against you.
+[pause]
+It's a blanket.
+[pause]
+The bed can hold you without asking questions.
+[pause]
+The night can keep watch without your help.
+[pause]
+You can rest even if sleep is shy.
+[pause]
+Rest is enough.
+[pause]
+Sleep can arrive like a guest… on its own time.
+[pause]
+You don't have to hunt for it.
+[pause]
+Quieter now.
+[pause]
+Drifting is welcome.
+[pause]
+If you wake again later… you can return to this same soft place.
+[pause]
+No failure in waking.
+[pause]
+Only another chance to settle.
+[pause]
+Breath in…
+[pause]
+breath out…
+[pause]
+Heavy body.
+[pause]
+Quiet room.
+[pause]
+<whisper>Soft.</whisper>
+[pause]
+<whisper>Safe.</whisper>
+[pause]
+<whisper>Rest.</whisper>
+[pause]
+The clock does not need you.
+[pause]
+The plans do not need you.
+[pause]
+Only this breath… and the next.
+[pause]
+<whisper>The night has you.</whisper>
+[pause]
+You can let go of listening.
+[pause]
+You can let go of trying.
+[pause]
+<whisper>Sleep when it comes.</whisper>
+[pause]
+Rest.
+[pause]
+Rest.
+[pause]
+Rest.

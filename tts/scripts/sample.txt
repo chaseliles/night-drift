@@ -1,0 +1,11 @@
+<soft><slow>There's nothing you need to finish right now.</slow></soft>
+[pause]
+Just this quiet.
+[long-pause]
+You can let your shoulders drop a little.
+[pause]
+<whisper>You're safe to rest.</whisper>
+[long-pause]
+Soft.
+[pause]
+Quiet.

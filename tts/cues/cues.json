@@ -1,0 +1,73 @@
+{
+  "voices": ["ara", "leo", "sal"],
+  "notes": "Relax cues. Breath pair has a real pause between the two lines. No whisper-rest (rated creepy). Avoid the word soften.",
+  "cues": [
+    {
+      "id": "breath-in",
+      "text": "Take a slow breath in.",
+      "wrap": "soft-slow",
+      "tags": ["breath"]
+    },
+    {
+      "id": "breath-in-deep",
+      "text": "Take a deep breath in.",
+      "wrap": "soft-slow",
+      "tags": ["breath"]
+    },
+    {
+      "id": "breath-out",
+      "text": "Let the breath out.",
+      "wrap": "soft-slow",
+      "tags": ["breath"]
+    },
+    {
+      "id": "breath-out-deep",
+      "text": "Let that breath out slowly.",
+      "wrap": "soft-slow",
+      "tags": ["breath"]
+    },
+    {
+      "id": "breath-pair",
+      "text": "Take a deep breath in.\n[pause]\nBreathe out.",
+      "wrap": "soft-slow",
+      "pauseSeconds": 2.8,
+      "tags": ["breath"]
+    },
+    {
+      "id": "shoulders",
+      "text": "Relax your shoulders. Let them drop.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    },
+    {
+      "id": "jaw",
+      "text": "Let your jaw rest. There is nothing it needs to hold.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    },
+    {
+      "id": "hands",
+      "text": "Let your hands rest. Let them be loose.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    },
+    {
+      "id": "belly",
+      "text": "Let your belly rest. There is nothing to hold.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    },
+    {
+      "id": "forehead",
+      "text": "Take a moment to relax your shoulders, and let your forehead and your eyes rest.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    },
+    {
+      "id": "limbs",
+      "text": "Let your arms rest. And let your legs rest.",
+      "wrap": "soft-slow",
+      "tags": ["body"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Night Drift",
+  "short_name": "Night Drift",
+  "description": "Personal wind-down sessions with growing quiet and soft ambient sound.",
+  "start_url": "./?v=22",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
